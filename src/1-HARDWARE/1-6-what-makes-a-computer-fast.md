@@ -54,14 +54,16 @@ Instead of finishing fetch, decode and execute for one instruction before starti
 
 **Counting cycles.** In one second:
 
-- CPU A: 4.0 billion ticks per core × 2 cores = 8 billion ticks in total
-- CPU B: 3.0 billion ticks per core × 8 cores = 24 billion ticks in total
+- CPU A: 4.0 billion ticks per core × 2 cores = 8 billion core-cycles in total (best case)
+- CPU B: 3.0 billion ticks per core × 8 cores = 24 billion core-cycles in total (best case)
+
+All cores share the same clock, so these totals are not "ticks": they count how many small steps all cores together could do in one second if every core were busy all the time.
 
 (Assume both CPUs have the same design, so a tick does the same amount of work.)
 
 **Task 1: an old game that uses only one core.** Only one core works, so only the speed of one core matters: A has 4.0 billion ticks per second, B has 3.0 billion. **CPU A wins**, by about a third.
 
-**Task 2: exporting a video, which can use all cores.** A has 8 billion ticks per second in total, B has 24 billion. **CPU B wins**, about 3 times faster.
+**Task 2: exporting a video, which can use all cores.** A has 8 billion core-cycles per second in total, B has 24 billion. **CPU B wins**, up to about 3 times faster. This is the best case: it assumes the work splits perfectly across all cores. In practice the gain is smaller, because some parts of the job cannot be split and the cores must share memory.
 
 Conclusion: for one-core tasks the clock speed of one core matters; for tasks that can be split, the total over all cores matters.
 
@@ -85,7 +87,7 @@ Conclusion: for one-core tasks the clock speed of one core matters; for tasks th
 
 **Q1.** 2.5 GHz = 2,500,000,000 ticks per second. In 2 seconds: 2 × 2,500,000,000 = **5,000,000,000** (5 billion) ticks.
 
-**Q2.** **CPU B.** Video editing and 3D rendering can be split across many cores, and B has 24 billion ticks per second in total against A's 8 billion. Browsing is light work, and both CPUs handle it easily.
+**Q2.** **CPU B.** Video editing and 3D rendering can be split across many cores, and B has 24 billion core-cycles per second in total (best case) against A's 8 billion. Browsing is light work, and both CPUs handle it easily.
 
 **Q3.** Clock speed can only be compared between CPUs of the same design. A phone CPU and a laptop CPU usually have different designs, different numbers of cores, different cache sizes and different power limits. GHz alone does not decide which is faster.
 

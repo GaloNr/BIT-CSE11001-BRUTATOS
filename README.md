@@ -92,6 +92,7 @@ All diagrams in `media/images` were made for this module by our team; no externa
 
 - corrections from the Stage 2 content review applied to ten sections (1.4, 1.5, 2.2 to 2.6, 3.4 to 3.6, 4.1);
 - 13 new diagrams added for the worked examples, following the teacher's feedback to use more images (35 diagrams in total);
+- 1.6 and the glossary corrected after the peer review by team CTRL+Mind;
 - placeholder files removed; README, module outline and task list updated.
 
 **Known limitations:** the content is written for complete beginners, so some topics are simplified (for example, the TCP/IP model is shown with four layers and IPv6 is only mentioned). The online Little Man Computer activity in 1.4 is optional and depends on an external website.
