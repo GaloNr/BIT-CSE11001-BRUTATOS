@@ -61,6 +61,10 @@ At 14:20 Dusty is driving towards the stairs on its way home with 12 % battery, 
 
 Lesson: safety must not depend on the network. The fast, local reactive layer protects Dusty even when a remote command is late or lost.
 
+![The surprising moment on a timeline: the local reaction is much faster than the network.](../../media/images/fig-4-1-timeline.png)
+
+*Figure 4.1.2: The surprising moment on a timeline: the local reaction is much faster than the network.*
+
 ## Try it yourself
 
 **Q1. Label the diagram.** Without looking at Figure 4.1.1, list the six steps of the Start command in order, and for each step name the module part (Hardware, Networks or Behaviorist AI) it mostly belongs to.

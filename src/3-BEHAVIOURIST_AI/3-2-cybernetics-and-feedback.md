@@ -75,6 +75,10 @@ Rules: below 21 → ON; above 23 → OFF; otherwise keep the current state. The 
 
 The temperature goes up and down around the goal, but stays close to it. Nobody told the heater a plan; the loop did the work.
 
+![The thermostat trace from the table as a graph.](../../media/images/fig-3-2-thermostat-trace.png)
+
+*Figure 3.2.2: The thermostat trace from the table as a graph.*
+
 ## Try it yourself
 
 **Q1. Trace.** Same rules, heater starts ON. Readings: 22.0, 23.2, 22.9, 21.4, 20.9, 21.8. Write the heater state after each reading.

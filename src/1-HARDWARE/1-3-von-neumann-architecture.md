@@ -77,6 +77,10 @@ The CPU must load the value at address 5 into a register. Step by step:
 
 Now the ALU can use 20 in a calculation. Writing works the same way, except that the CPU sends WRITE and puts the value on the data bus itself.
 
+![The worked example as a picture: which bus carries what in each of the four steps.](../../media/images/fig-1-3-read-address-5.png)
+
+*Figure 1.3.2: The worked example as a picture: which bus carries what in each of the four steps.*
+
 ## Try it yourself
 
 **Q1. Who does it?** Name the part (control unit, ALU, register, memory, bus) that:

@@ -69,6 +69,10 @@ Each moment, look at which triggers are true, then take the **highest** active b
 
 Look at moment 5: going home is important, but not falling down the stairs is more important. Once the cliff is behind it, GO HOME takes over again by itself (moment 6). Nobody wrote a plan for "cliff on the way home"; the layers handled it.
 
+![The six moments from the table: the highest active behavior wins each time.](../../media/images/fig-3-4-who-controls-the-wheels.png)
+
+*Figure 3.4.2: The six moments from the table: the highest active behavior wins each time.*
+
 ## Try it yourself
 
 **Q1. Predict.** Which behavior wins, and what does Dusty do? a) bumper pressed and dirt detected b) battery 10 % and nothing else c) cliff detected and bumper pressed d) only "always true"

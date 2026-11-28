@@ -59,6 +59,10 @@ Suppose each packet can carry **1,000 bytes** of data (to keep the numbers simpl
 - Packets #1 to #4 each carry 1,000 bytes; packet #5 carries the last 500 bytes.
 - Each packet also has its own header, so a bit more than 4,500 bytes actually travel across the network.
 
+![A 4,500-byte file split into five packets, each with its own header.](../../media/images/fig-2-2-how-many-packets.png)
+
+*Figure 2.2.2: A 4,500-byte file split into five packets, each with its own header.*
+
 ## Try it yourself
 
 **Q1. Rebuild.** Dusty receives these packets in this order. Each payload is 4 characters (a space counts as a character). Put them in order and read the message.

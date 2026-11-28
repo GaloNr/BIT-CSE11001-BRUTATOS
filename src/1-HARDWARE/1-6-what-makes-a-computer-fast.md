@@ -65,6 +65,10 @@ Instead of finishing fetch, decode and execute for one instruction before starti
 
 Conclusion: for one-core tasks the clock speed of one core matters; for tasks that can be split, the total over all cores matters.
 
+![CPU A wins a one-core task; CPU B wins a task that uses all cores.](../../media/images/fig-1-6-cpu-a-vs-b.png)
+
+*Figure 1.6.2: CPU A wins a one-core task; CPU B wins a task that uses all cores.*
+
 ## Try it yourself
 
 **Q1. Calculate.** A CPU runs at 2.5 GHz. How many clock ticks does it make in 2 seconds?

@@ -81,6 +81,10 @@ Look closely at step 3 of the trace. STORE 7 is stored at address 2, so it is te
 
 The PC changes during **fetch**, not during execute. While an instruction runs, the PC already shows the address of the **next** instruction.
 
+![The state of PC, IR, ACC and address 7 after each cycle. Shaded boxes changed in that cycle.](../../media/images/fig-1-4-trace-states.png)
+
+*Figure 1.4.2: The state of PC, IR, ACC and address 7 after each cycle. Shaded boxes changed in that cycle.*
+
 ## Try it yourself
 
 **Q1. Predict.** A new program is stored at addresses 0 to 4: LOAD 5, ADD 6, ADD 6, STORE 7, HALT. Address 5 holds 20 and address 6 holds 22. Before tracing, predict the final value at address 7. Then trace it in a table like the worked example.

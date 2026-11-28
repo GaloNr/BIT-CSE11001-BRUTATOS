@@ -63,6 +63,10 @@ Check three rules: exactly **4 parts**, separated by dots, and each part a whole
 - `192.168.256.1`: the third part is 256, more than one byte can hold. **Invalid.**
 - `172.16.5`: only 3 parts. **Invalid.**
 
+![Checking three addresses against the three rules.](../../media/images/fig-2-3-valid-or-not.png)
+
+*Figure 2.3.2: Checking three addresses against the three rules.*
+
 ## Try it yourself
 
 **Q1. Valid or invalid?** Explain each answer.

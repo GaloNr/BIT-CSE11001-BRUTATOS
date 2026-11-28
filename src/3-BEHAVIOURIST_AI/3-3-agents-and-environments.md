@@ -64,6 +64,10 @@ Start: Dusty in A, both squares dirty.
 
 After step 3 the job is done, but Dusty keeps moving left and right forever, wasting battery. Why? It has **no memory**: in step 5 it cannot know that B was already cleaned. This is a limit of purely reactive agents (more in 3.6).
 
+![The six steps of the trace. After step 3 every move is wasted.](../../media/images/fig-3-3-vacuum-world-trace.png)
+
+*Figure 3.3.2: The six steps of the trace. After step 3 every move is wasted.*
+
 ## Try it yourself
 
 **Q1. Name the parts.** For a self-driving delivery robot on a campus, give two sensors, two actuators, one percept and one action.

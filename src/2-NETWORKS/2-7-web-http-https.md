@@ -77,6 +77,10 @@ URL: `https://bit.edu.cn.secure-login.xyz/login`
 
 The padlock only means the connection to secure-login.xyz is encrypted; it gives no reason to trust that site.
 
+![The phishing link taken apart: the real owner is secure-login.xyz.](../../media/images/fig-2-7-phishing-url.png)
+
+*Figure 2.7.2: The phishing link taken apart: the real owner is secure-login.xyz.*
+
 ## Try it yourself
 
 **Q1. Real or fake?** For each URL, name the real domain and decide whether it belongs to BIT (bit.edu.cn).

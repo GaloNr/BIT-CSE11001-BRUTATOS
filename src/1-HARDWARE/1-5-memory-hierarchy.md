@@ -67,6 +67,10 @@ That is why the CPU tries hard to find data in cache first. When data the CPU ne
 4. The numbers the CPU is adding at this exact moment (for example your health minus damage) sit in **registers**.
 5. You save the game: your progress is written from RAM back to the SSD. If the power went off before saving, the progress in RAM would be lost.
 
+![Playing a game: data is copied up the hierarchy while you play and saved back to the SSD.](../../media/images/fig-1-5-game-example.png)
+
+*Figure 1.5.2: Playing a game: data is copied up the hierarchy while you play and saved back to the SSD.*
+
 ## Try it yourself
 
 **Q1. Order.** Put these in order from fastest to slowest: RAM, HDD, register, SSD, cache.

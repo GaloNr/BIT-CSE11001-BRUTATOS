@@ -65,6 +65,10 @@ You tap "Pause" in the app. On Dusty's side, the data goes **up** the layers:
 3. **Transport:** the TCP header carries the port number that belongs to Dusty's control program, and a sequence number. TCP checks that nothing is missing, and passes the data to the control program.
 4. **Application:** the control program reads the command "PAUSE" and stops the wheels.
 
+!["PAUSE" travels up the layers inside Dusty; each layer checks and removes its own header.](../../media/images/fig-2-4-pause-up-the-layers.png)
+
+*Figure 2.4.2: "PAUSE" travels up the layers inside Dusty; each layer checks and removes its own header.*
+
 ## Try it yourself
 
 **Q1. Which layer?** a) choosing the route across several countries b) making sure lost data is sent again c) a web page request "GET /index.html" d) the radio signal between Dusty and the router

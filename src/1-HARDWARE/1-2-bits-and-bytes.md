@@ -99,6 +99,10 @@ Row 2 of the map in Figure 1.2.2 is 10000101. Using the place values 128, 64, 32
 
 So Dusty stores row 2 as the number 133. The computer does not "see" walls; it only keeps this number.
 
+![Converting 13 to binary: try each place value from the biggest and subtract.](../../media/images/fig-1-2-decimal-to-binary.png)
+
+*Figure 1.2.3: Converting 13 to binary: try each place value from the biggest and subtract.*
+
 ## Try it yourself
 
 **Q1. Convert.** Turn these binary numbers into normal numbers: a) 1010  b) 11111111
