@@ -43,7 +43,7 @@ The numbers in nanoseconds (1 ns = one billionth of a second) are hard to imagin
 
 | Level | Real access time (approximate) | "Stretched" time |
 | --- | --- | --- |
-| Cache | about 1 ns | 1 second |
+| Cache (the fastest level, L1) | about 1 ns | 1 second |
 | RAM | about 100 ns | under 2 minutes |
 | SSD | about 100,000 ns (0.1 ms) | about 1 day |
 | HDD | about 10,000,000 ns (10 ms) | about 4 months |
@@ -87,7 +87,7 @@ That is why the CPU tries hard to find data in cache first. When data the CPU ne
 
 **Q2.** Everything typed since the last save is lost. Unsaved text exists only in RAM, which is **volatile** and loses its contents without power. The last saved version is safe on the SSD, which is **non-volatile**.
 
-**Q3.** Laptop B. With 8 GB, RAM fills up and the computer must keep moving data between RAM and the much slower SSD (this is called swapping), so everything slows down. With 32 GB, everything fits in RAM.
+**Q3.** Laptop B. With 8 GB, RAM fills up and the computer must keep moving data between RAM and the much slower SSD (this is called swapping), so everything slows down. With 32 GB, the laptop is much less likely to run out of RAM, so it rarely has to swap.
 
 **Q4.** The 256 GB is **storage** (the phone's flash memory), not RAM. Apps are kept in storage, but only the ones running right now are in RAM, and phones usually have about 6 to 16 GB of RAM.
 

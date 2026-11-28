@@ -38,6 +38,8 @@ All terms in this section were introduced earlier. Use the [glossary](../../GLOS
 | 5 | The **behaviors** decide (cliff > bump > home > spot > wander), and the winning behavior sends commands to the **motors**. Wall following and speed control use **feedback loops**. The map is kept in **memory**. | 1.5, 3.2, 3.3, 3.4 |
 | 6 | When finished, Dusty sends "Cleaning finished" back the same way: Wi-Fi, router, internet, server, your phone. The phone shows it: **output**. | 1.1, 2.1 to 2.7 |
 
+Note: going through the company's server is how many robot vacuums work, and it is the setup we use for Dusty, but not every robot works exactly this way; some can also be controlled directly inside the home network. Also, TCP makes delivery reliable, but it cannot guarantee that a command gets through if the connection is down. That is why the app waits for Dusty's own confirmation (for example "Cleaning started") before showing success.
+
 ### Why the three parts need each other
 
 - Without **hardware**, there is nothing to sense or move, and nowhere to run the behaviors.
@@ -85,7 +87,8 @@ Lesson: safety must not depend on the network. The fast, local reactive layer pr
 
 ## Common mistakes
 
-- **Thinking the app talks to the robot directly.** It usually goes through the company's server.
+- **Thinking the app talks to the robot directly.** In our setup (and for many real robots) it goes through the company's server.
+- **Thinking TCP guarantees the command arrives.** TCP resends lost data, but if the connection is broken the command cannot arrive; the app needs a confirmation from the robot.
 - **Thinking the network makes Dusty safe.** Safety reactions are local and must work without the network.
 - **Treating the three parts separately.** The point of this module is that real systems need all three together.
 

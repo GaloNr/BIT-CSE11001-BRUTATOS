@@ -56,7 +56,7 @@ For some apps, **late data is useless**. In a video call, a frame that arrives h
 | Lost data resent? | yes | no |
 | Arrives in order? | yes | not guaranteed |
 | Speed / delay | slower, more delay | faster, less delay |
-| Good for | web pages, email, files, app commands, updates | video calls, online games, live streams |
+| Good for | web pages, email, files, app commands, updates | video calls, online games, very low-delay live video |
 
 ## Worked example: Dusty's firmware update
 
@@ -83,8 +83,8 @@ Dusty downloads a new version of its software (a firmware update, 5 MB) and you 
 a) **TCP**: the email must arrive complete.
 b) **UDP**: an old position is useless; the next update replaces it.
 c) **TCP**: a PDF with missing bytes would be broken.
-d) **UDP** (typical for live streaming): low delay matters more than every frame. (Recorded videos, like a lesson you watch later, often use TCP because a short wait for buffering is acceptable.)
-e) **TCP**: a command must arrive exactly and must not get lost.
+d) **It depends; both answers are acceptable with a reason.** Many live sports streams are sent over HTTP (so TCP) with a few seconds of buffering, which is why they run a little behind real time. Services that need very low delay use UDP-based protocols. (Recorded videos, like a lesson you watch later, usually use TCP.)
+e) **TCP**: a command must arrive exactly and must not get lost. But TCP alone does not make the command safe: TCP only confirms that the data arrived, not that Dusty actually stopped. The robot should also send its own confirmation ("stopped") back to the app.
 
 **Q2.** The receiver sends ACKs for what it got, which shows that #2 is missing. The sender gets no ACK for #2 before the timeout (or notices the gap from the ACKs), so it **sends #2 again**. The receiver keeps #3 waiting, and when #2 arrives it puts #1, #2, #3 in order and gives them to the app.
 

@@ -60,7 +60,7 @@ You may see a seven-layer model called **OSI**. It splits the same jobs into mor
 
 You tap "Pause" in the app. On Dusty's side, the data goes **up** the layers:
 
-1. **Link:** the Wi-Fi chip receives radio signals and checks that the frame is for its MAC address. It removes the Wi-Fi header.
+1. **Link:** the Wi-Fi chip receives radio signals and checks that the data is for its MAC address. It removes the Wi-Fi header.
 2. **Internet:** the IP header says the packet is for 192.168.1.37 (Dusty). The IP header is removed.
 3. **Transport:** the TCP header carries the port number that belongs to Dusty's control program, and a sequence number. TCP checks that nothing is missing, and passes the data to the control program.
 4. **Application:** the control program reads the command "PAUSE" and stops the wheels.
@@ -83,7 +83,7 @@ You tap "Pause" in the app. On Dusty's side, the data goes **up** the layers:
 
 **Q2.** From the top down: **TCP header first**, then the IP header, then the Wi-Fi header (Wi-Fi is outermost, as in Figure 2.4.1).
 
-**Q3.** Only the **link layer** changes (from Wi-Fi to Ethernet). The internet, transport and application layers stay the same, so the browser does not change. This independence is the main reason we use layers.
+**Q3.** Only the **link layer** technology changes (from Wi-Fi to Ethernet). The internet, transport and application layers use the same protocols, so the browser itself does not need to change. This independence is the main reason we use layers. (In practice the laptop may get a new IP address on the cable network, so a download that is already running can be interrupted and restart; the browser simply opens a new connection.)
 
 **Q4.** IP only tries to deliver each packet to the right address; it does **not** guarantee delivery or order. **TCP** (transport layer) checks for missing packets, asks for them again and puts them in order (2.5).
 

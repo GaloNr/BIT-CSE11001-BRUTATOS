@@ -81,7 +81,7 @@ d) a program that plays chess
 e) a drone that must avoid birds while flying
 f) answering questions about history
 
-**Q2. Trace.** Dusty uses the rule "bump → turn 90° right → go forward" in a long corridor that is exactly as wide as Dusty's turning space, with a wall at the end. Describe what happens and whether Dusty gets stuck. (Hint: draw it.)
+**Q2. Trace.** A dead-end corridor is only a little wider than Dusty. Dusty drives up the **middle** of the corridor towards the closed end. Its rule is "bump → turn 90° right **on the spot** → go forward" (it rotates without moving forward or back). Describe what happens and whether Dusty gets stuck. (Hint: draw it.)
 
 **Q3. Find the error.** "Behaviorist robots are useless because they cannot plan." Write a fairer sentence.
 
@@ -99,7 +99,7 @@ d) **Badly**: chess needs looking ahead many moves, which is planning and search
 e) **Well** for the avoiding part: fast reaction to a sudden bird is exactly what reactive layers do (navigation to a destination needs more).
 f) **Badly**: this needs knowledge and language (today usually connectionist models).
 
-**Q2.** Dusty drives to the end wall and bumps, turns right and now faces a side wall, bumps again, turns right and faces back down the corridor. So it drives back out: it **escapes** after two bumps. 90° turns do not trap it here, while 180° turns in a narrow gap do. Small changes in rules or room shape change the behavior a lot, which is why reactive robots must be tested in many real situations.
+**Q2.** With this starting position: Dusty drives to the end wall and bumps, turns right on the spot and now faces the right-hand side wall, which is very close. It moves forward, bumps at once, turns right again and now faces back down the corridor. So it drives back out: it **escapes** after two bumps. (A different starting position or a wider corridor can give a different result, which is why the question fixes the setup.) 90° turns do not trap it here, while 180° turns in a narrow gap do. Small changes in rules or room shape change the behavior a lot, which is why reactive robots must be tested in many real situations.
 
 **Q3.** "Behaviorist robots are excellent at fast, safe reactions in a changing world, but on their own they cannot plan long tasks, so they are often combined with planning systems."
 

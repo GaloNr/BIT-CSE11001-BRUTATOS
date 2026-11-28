@@ -97,7 +97,7 @@ A) the browser draws the page  B) the resolver asks the root server  C) the brow
 
 **Q1.** D, B, E, F, C, A.
 
-**Q2.** With the name, the page does **not** open: the laptop cannot find the IP address (unless the answer is still in cache). With the IP address typed directly, the connection can still work, because DNS is only needed to translate the name. (Some websites refuse requests by IP address only, but the network path itself works.)
+**Q2.** With the name, the page does **not** open: the laptop cannot find the IP address (unless the answer is still in cache). With the IP address typed directly, the laptop can still **reach the server**, because DNS is only needed to translate the name. But the page may still not open properly: one server often hosts many websites and uses the name to choose the right one, and HTTPS security certificates are issued for the domain name, so the browser may show a warning.
 
 **Q3.** The answer from the first lookup was saved in **cache** (on your laptop and the resolver), so the laptop does not need to ask the root, .cn and bit.edu.cn servers again.
 

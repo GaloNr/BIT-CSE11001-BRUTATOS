@@ -20,7 +20,7 @@ You send a 3 MB photo to a friend. It does not travel as one big piece. It is cu
 - **Packet:** a small piece of data sent across a network, with a label attached.
 - **Header:** the label at the front of a packet: where it comes from, where it goes, and its number in the sequence.
 - **Payload:** the actual piece of data inside the packet.
-- **Sequence number:** the packet's position in the original message (#1, #2, #3 ...).
+- **Sequence number:** a number that shows the position of a piece of data in the original message (#1, #2, #3 ...). Not every packet has one: it is added by protocols that care about order, such as TCP (2.5).
 - **Packet switching:** sending data as separate packets that share the network with everyone else's packets.
 - **Circuit switching:** reserving one fixed path for the whole conversation (how old telephone networks worked).
 
@@ -40,7 +40,7 @@ On most networks one packet carries at most about **1,500 bytes**. (Remember fro
 
 *Figure 2.2.1: The message "START CLEANING AT 9" is split into 5 packets. Each has a header (where it goes and its number) and a payload (4 characters). The packets take different routes, arrive in a different order, and are sorted by number at the end.*
 
-A real header also contains the sender's address (so the answer can come back) and a check value that lets the receiver notice if the packet was damaged on the way.
+A real header also contains the sender's address (so the answer can come back) and a check value that lets the receiver notice if the packet was damaged on the way. In this lesson we number the packets to show the idea; in real networks the numbering is done by a protocol such as TCP, which you will meet in 2.5.
 
 ### Packet switching vs circuit switching
 

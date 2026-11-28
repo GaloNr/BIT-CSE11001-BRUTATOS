@@ -22,7 +22,7 @@ In the 1980s, the roboticist **Rodney Brooks** at MIT proposed a clean answer: o
 - **Behavior:** a small, complete sense-act unit with one job, for example "escape from obstacles". Each behavior watches its own sensors and suggests its own action.
 - **Layer:** one behavior (or a group) in the design. Brooks numbered them from layer 0, the most basic, upwards.
 - **Subsumption architecture:** Brooks's design in which higher layers can **subsume** (take over) lower ones by suppressing their signals, while the lower layers keep running.
-- **Suppress:** block another behavior's command and replace it with your own.
+- **Suppress:** block another behavior's command and replace it with your own. The suppressed behavior is not deleted; it takes over again as soon as the more urgent one goes quiet.
 - **Arbitration:** deciding which behavior's command reaches the motors.
 - **Representation:** an internal model of the world, such as a map.
 
@@ -46,9 +46,13 @@ For Dusty we use a simplified, very common version of this idea: we list the beh
 
 ![Dusty's layered behaviors](../../media/images/fig-3-4-subsumption.png)
 
-*Figure 3.4.1: Dusty's five behaviors. Each has its own trigger. A more urgent behavior suppresses every behavior below it, so the wheels get only one command at a time.*
+*Figure 3.4.1: Dusty's five behaviors. Number 1 is the most urgent, number 5 the least. Each has its own trigger. A more urgent behavior suppresses every behavior below it, so the wheels get only one command at a time.*
 
-Note: Brooks numbered layers from the bottom, and in his robots higher layers suppress lower ones through special connections between modules. Our priority list is a simpler way to show the same key idea: separate simple behaviors, combined so that the right one takes over at the right moment.
+**How to read the list: 1 = highest priority.** Behavior 1 beats everything; behavior 5 only gets the wheels when nothing else wants them.
+
+Example of two behaviors at once: the bumper is pressed (behavior 2) and the battery is low (behavior 3). 2 is higher than 3, so ESCAPE controls the wheels first. As soon as Dusty has backed away and the bumper is no longer pressed, GO HOME takes over by itself.
+
+**Careful with the numbers.** Brooks counted his layers from the bottom up (layer 0 = the most basic), so in his papers a *bigger* layer number is a *higher* layer, and higher layers suppress lower ones through special connections between modules. In Dusty's list we count by priority instead, so *1* is the strongest. Both show the same key idea: separate simple behaviors, combined so that the right one takes over at the right moment.
 
 ## Worked example: who controls the wheels?
 

@@ -77,7 +77,7 @@ An agent must balance two things: **exploit** (use the best action it knows so f
 
 **Q2. Predict.** The designer changes the step cost from -1 to **0**. The charger is still +10 and the stairs still -10. Does Dusty still prefer Path 1 over Path 2? What changes?
 
-**Q3. Design.** You want Dusty to learn to clean a dirty square (B4) on its way to the charger. Suggest a reward for reaching B4 and explain what Dusty would then learn. Which path would it choose?
+**Q3. Design.** You want Dusty to learn to clean a dirty square (B4) on its way to the charger. Suggest a reward for cleaning B4 and explain what Dusty would then learn. Which path would it choose? (Assume Dusty cleans a square while driving over it, so cleaning needs no extra moves.)
 
 **Q4. Find the problem.** A designer gives Dusty **+1 every time the dirt sensor detects dirt**. After learning, Dusty has found a trick that earns a lot of reward without cleaning the room well. Describe a possible trick and suggest a better reward.
 
@@ -89,7 +89,7 @@ An agent must balance two things: **exploit** (use the best action it knows so f
 
 **Q2.** With no step cost, Path 1 gives 0 + 10 = +10 and Path 2 also gives +10. Dusty no longer has any reason to hurry: both paths are equally good, and even very long wandering paths score +10. The step cost is what teaches "be quick".
 
-**Q3.** For example +5 for entering B4 (only the first time). Path via B4: A1 → A2 → A3 → B3 → B4 → A4 = 5 moves: -5 + 5 + 10 = **+10**, which beats Path 1 (+7). Dusty learns to go through B4 before the charger. (If the reward for B4 were only +1, the detour would give -5 + 1 + 10 = +6 < 7, and Dusty would skip the dirt.)
+**Q3.** For example +5 when B4 has actually been **cleaned** (the dirt sensor reports that B4 is now clean), given only once. Rewarding just *entering* B4 would be a mistake: Dusty could learn to visit the square without cleaning it (the same problem as Q4). Path via B4: A1 → A2 → A3 → B3 → B4 → A4 = 5 moves: -5 + 5 + 10 = **+10**, which beats Path 1 (+7). Dusty learns to go through B4 before the charger. (If the reward for B4 were only +1, the detour would give -5 + 1 + 10 = +6 < 7, and Dusty would skip the dirt.)
 
 **Q4.** Possible trick: Dusty stays on one very dirty spot, or drives back and forth over the same line of dirt (or even pushes dirt out of the bin and picks it up again), collecting +1 again and again. Better: reward the **result** we want, for example a reward for the amount of floor that ends up clean, or for each *new* square cleaned, plus a small cost per move.
 

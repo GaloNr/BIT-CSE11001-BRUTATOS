@@ -81,7 +81,7 @@ a) 8.8.8.8  b) 192.168.1.300  c) 255.255.255.255  d) 10.20.30  e) 172.16.0.-1
 **Q1.**
 a) **Valid**: 4 parts, each 0 to 255.
 b) **Invalid**: 300 is bigger than 255.
-c) **Valid**: 255 is the largest value one byte can hold (all bits 1).
+c) **Valid format**: 255 is the largest value one byte can hold (all bits 1). But this exact address is special: it is the broadcast address, meaning "every device on this local network", so it is never given to a single device.
 d) **Invalid**: only 3 parts.
 e) **Invalid**: negative numbers are not allowed.
 
@@ -97,6 +97,7 @@ e) **Invalid**: negative numbers are not allowed.
 
 - **Allowing parts above 255.** Each part is one byte: 0 to 255 only.
 - **Thinking every device has a unique public IP.** Most home devices share their router's public address.
+- **Thinking every valid-looking address can belong to a device.** Some addresses, such as 255.255.255.255 (broadcast), are reserved for special jobs.
 - **Mixing up IP and MAC.** IP works across networks; MAC only inside one LAN.
 
 ## Sources

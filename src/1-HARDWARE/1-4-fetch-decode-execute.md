@@ -65,7 +65,21 @@ The PC starts at 0 and ACC starts at 0.
 | 3 | 2 | STORE 7 | 3 | store ACC into address 7 | address 7 = 42 | 42 | address 7: 0 becomes 42 |
 | 4 | 3 | HALT | 4 | stop | the program ends | 42 | none |
 
+Look at the "PC after" column: the PC is always one ahead of the instruction being executed, because it moves forward during fetch.
+
 Result: the program added the numbers in addresses 5 and 6 and saved the answer, 42, in address 7. Four instructions needed four full cycles.
+
+### Watch the PC: the easiest place to make a mistake
+
+Look closely at step 3 of the trace. STORE 7 is stored at address 2, so it is tempting to think the PC is 2 while STORE 7 runs. It is not:
+
+| Moment | PC | IR |
+| --- | --- | --- |
+| just before fetching STORE 7 | 2 | ADD 6 (the previous instruction) |
+| fetch: copy STORE 7 into IR, then add 1 to PC | 3 | STORE 7 |
+| while STORE 7 is executing | 3 | STORE 7 |
+
+The PC changes during **fetch**, not during execute. While an instruction runs, the PC already shows the address of the **next** instruction.
 
 ## Try it yourself
 
@@ -83,6 +97,17 @@ What is the mistake? What should ACC be?
 
 **Q6. Try it on a real simulator (optional).** Little Man Computer (LMC) is a free teaching simulator of a simple CPU. Open https://peterhigginson.co.uk/lmc/ in a browser, delete any code in the editor, type the program below, then press the button that loads it into memory (**Submit**) and then **Run**. When the simulator asks for input, type 20 and press Enter, then 22.
 
+LMC uses three-letter names. The ones in this program:
+
+| LMC instruction | What it does | Our CPU |
+| --- | --- | --- |
+| INP | takes a number typed by the user and puts it in the accumulator | similar to LOAD (but from the user, not from memory) |
+| STA x | stores the accumulator into memory box x | STORE |
+| ADD x | adds the value in memory box x to the accumulator | ADD |
+| OUT | shows the accumulator in the OUTPUT box | (no equivalent) |
+| HLT | stops the program | HALT |
+| DAT | reserves a memory box; here the box is named FIRST | a data address, like 5 or 6 |
+
 ```
         INP
         STA FIRST
@@ -93,7 +118,7 @@ What is the mistake? What should ACC be?
 FIRST   DAT
 ```
 
-Watch the "Program counter" box change. Which value appears in the OUTPUT box? Which LMC instruction in this program does the same job as our STORE? (LMC is a simplified model for teaching, not a real CPU.)
+Watch the "Program counter" box change. Which value appears in the OUTPUT box? Then **predict**: what will OUTPUT show if you type 7 and 5 instead? Run it again to check. (LMC is a simplified model for teaching, not a real CPU.)
 
 ## Answers
 
@@ -123,7 +148,7 @@ Watch the "Program counter" box change. Which value appears in the OUTPUT box? W
 
 **Q5.** Each check of the bumper takes only a few instructions. If the chip runs millions of cycles per second, 100 checks per second use a tiny part of its time, and the gap between two checks is only 0.01 seconds. To a human, a reaction within about 0.01 seconds looks instant.
 
-**Q6.** The OUTPUT box shows **42**. The first INP reads 20 and STA FIRST stores it in memory; the second INP puts 22 into the accumulator; ADD FIRST adds the stored 20. **STA** (store accumulator) does the same job as our STORE. (LMC's version of our LOAD is LDA, which this program does not need, because INP already puts the number into the accumulator.)
+**Q6.** The OUTPUT box shows **42**. The first INP reads 20 and STA FIRST stores it in memory; the second INP puts 22 into the accumulator; ADD FIRST adds the stored 20, and OUT shows 42. With 7 and 5 the program does the same steps, so OUTPUT shows **12**. The Program counter goes up by 1 after each fetch, exactly like the PC in our trace. (LMC also has LDA, its version of our LOAD; this program does not need it, because INP already puts the number into the accumulator.)
 
 ## Common mistakes
 
