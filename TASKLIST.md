@@ -61,13 +61,13 @@ Updated November 5, 2026 (Stage 2). Where several people are listed, the first n
 
 | ID | Task | Expected result | Responsible | Internal deadline | Status | Depends on |
 | --- | --- | --- | --- | --- | --- | --- |
-| T38 | Collect teacher, peer and audience feedback | Feedback list, one task per problem | Ahmed | Nov 15 | Not started | T37 |
-| T39 | Fix the Markdown, then update every affected resource | All corrections done | Section authors, Khalid | Nov 22 | Not started | T38 |
+| T38 | Collect teacher, peer and audience feedback | Feedback list, one task per problem | Ahmed | Nov 15 | Completed | T37 |
+| T39 | Fix the Markdown, then update every affected resource | All corrections done | Section authors, Khalid | Nov 22 | Completed (Markdown); resources updated in their own submissions | T38 |
 | T40 | Final versions of the three videos | Final video files | Beknazar | Nov 25 | Not started | T39 |
 | T41 | Final Study Guide, Test Bank and Slides | Final documents | Rassul (guide), Ariet (test bank), Sanzhar (slides) | Nov 25 | Not started | T39 |
-| T42 | Write the improvement summary | What changed, why, and where to see it | Khalid, Rassul | Nov 26 | Not started | T39 |
+| T42 | Write the improvement summary | What changed, why, and where to see it | Khalid, Rassul | Nov 26 | Completed | T39 |
 | T43 | Final consistency check across all resources | Same terms, facts and answers everywhere | Rassul, Sanzhar | Nov 26 | Not started | T40, T41 |
-| T44 | Final package check and submission | Submission on the course site | Rassul, Khalid (final check) | Nov 27 (submit Nov 28) | Not started | T42, T43 |
+| T44 | Final package check and submission | Submission on the course site | Rassul, Khalid (final check) | Nov 27 (submit Nov 28) | Completed | T42, T43 |
 
 <br>
 

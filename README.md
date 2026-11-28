@@ -11,7 +11,7 @@ Selected Module: **Hardware, Networks and Behaviourist AI**
 | Name | ID | GitHub | Role | Sections written | Sections reviewed |
 |------|----|--------|------|------------------|-------------------|
 | Mussaldinov Rassul 苏岚 | **1820262146** | [murezki](https://github.com/murezki) | Research & Learning Lead (research plan, learning goals, glossary, submission) | 3.4, 3.5, 3.6, 4.1 | 1.1, 1.7, 3.1, 3.2, 3.3 (+ clarity check of all) |
-| Matashev Ariet 舒尔恪 | **1820262363** | [gau](https://github.com/Arito-star) | Systems & Workflow Architect (workflow, task coordination) | 1.1, 1.2, 1.3 | 1.4, 1.5 |
+| Matashev Ariet 舒尔恪 | **1820262363** | [Arito-star](https://github.com/Arito-star) | Systems & Workflow Architect (workflow, task coordination) | 1.1, 1.2, 1.3 | 1.4, 1.5 |
 | Ali Ahmed 柳青 | **1820262072** | [rollazoal](https://github.com/rollazoal) | Project Manager (timeline, meetings, deadlines, progress) | 2.5, 2.6, 2.7 | 2.1, 2.2 |
 | Benslima Khalid 韩力 | **1820262152** | [hassanbennani56-gif](https://github.com/hassanbennani56-gif) | Content Reviewer & Quality Assurance (QA) | 3.1, 3.2, 3.3 | 1.2, 1.3, 1.6, 2.3, 2.4, 2.7, 3.4, 3.5 |
 | Kalbaev Beknazar 柏克 | **1820262361** | [BaiKe77](https://github.com/BaiKe77) | Visual Design Lead (sources, diagrams, video) | 1.4, 1.5, 1.6, 1.7 | 3.6, 4.1 |
@@ -27,31 +27,48 @@ First-year university students from any major who use computers and phones every
 
 The full list of learning goals, the order of topics, authors, reviewers and the status of every section are in [MODULEOUTLINE.md](MODULEOUTLINE.md).
 
+## Start here
+
+1. Read [MODULEOUTLINE.md](MODULEOUTLINE.md) for the learning goals and the list of sections.
+2. Follow the study route in [media/studyplan.md](media/studyplan.md): sections 1.1 to 1.7, then 2.1 to 2.7, then 3.1 to 3.6, and finish with 4.1.
+3. Keep [GLOSSARY.md](GLOSSARY.md) open: every key term has one definition used in all our materials.
+
+Each section follows the same template: After this section you can, Start with an example, Words you need, Explanation, Worked example, Try it yourself, Answers, Common mistakes, Sources.
+
 ## Where To Find
 
 - [MODULEOUTLINE.md](MODULEOUTLINE.md): learning goals, all topics, authors, reviewers and status of every section
-- [GLOSSARY.md](GLOSSARY.md): one definition for every key term, used in all our materials
+- [GLOSSARY.md](GLOSSARY.md): definitions of all key terms
 - [src/1-HARDWARE](src/1-HARDWARE): Part 1 "Hardware", sections 1.1 to 1.7
 - [src/2-NETWORKS](src/2-NETWORKS): Part 2 "Networks", sections 2.1 to 2.7
 - [src/3-BEHAVIOURIST_AI](src/3-BEHAVIOURIST_AI): Part 3 "Behaviourist AI", sections 3.1 to 3.6
 - [src/4-PUTTING_IT_TOGETHER](src/4-PUTTING_IT_TOGETHER): Part 4, section 4.1
-- [media/images](media/images): all diagrams used in the lessons
+- [media/images](media/images): all 35 diagrams used in the lessons (`fig-<section>-<name>.png`)
 - [media/studyplan.md](media/studyplan.md): suggested study route
-- `media/ppt`: PPT slides (Stage 2)
-- `media/video`: video tutorials and plans for the live mini lecture (Stage 2)
-- [PROJECTPLAN.md](PROJECTPLAN.md): project plan
-- [TASKLIST.md](TASKLIST.md): task list
-- [MEETING_TIMELINE.md](MEETING_TIMELINE.md): meeting summaries
+- [PROJECTPLAN.md](PROJECTPLAN.md), [TASKLIST.md](TASKLIST.md), [MEETING_TIMELINE.md](MEETING_TIMELINE.md): project plan, task list and meeting summaries
+
+## Learning resources built from this content
+
+The Study Guide and Test Bank, the PPT slides and the four video tutorials are too large for this repository. They are submitted as separate assignments on Lexue:
+
+| Resource | Files |
+| --- | --- |
+| Study Guide and Test Bank | `BRUTATOS_Stage2_StudyGuide_TestBank_V1.zip` and its final version |
+| PPT slides | `BRUTATOS_Stage2_PPT_V1.pptx` and its final version |
+| Video tutorials (watch in this order) | `BRUTATOS_Video01_Hardware.mp4`, `BRUTATOS_Video02_Networks.mp4`, `BRUTATOS_Video03_BehavioristAI.mp4`, `BRUTATOS_Video04_FinalMission.mp4` |
+| Mini lecture (BH7) | `BRUTATOS_MiniLecture_BH7.pptx` |
+
+## How to open the materials
+
+All lessons are plain Markdown. Open them on GitHub, or download the repository and open the `.md` files in any Markdown viewer (for example VS Code with "Open Preview"). Images use relative paths, so keep the folder structure as it is. Section 2.6 asks learners to type `nslookup`, `ping` and `traceroute` (Windows: `tracert`) in a terminal; nothing needs to be installed. Section 1.4 has an optional activity with the online Little Man Computer simulator; the paper trace in the same section works without it.
 
 ## Folder Structure
 
 ```
 BIT-CSE11001-BRUTATOS/
 ├── media/
-│   ├── images/          diagrams (fig-<section>-<name>.png)
-│   ├── ppt/
-│   ├── video/
-│   └── studyplan.md
+│   ├── images/          35 diagrams (fig-<section>-<name>.png)
+│   └── studyplan.md     suggested study route
 ├── src/
 │   ├── 1-HARDWARE/            1.1 to 1.7
 │   ├── 2-NETWORKS/            2.1 to 2.7
@@ -69,10 +86,12 @@ BIT-CSE11001-BRUTATOS/
 
 All diagrams in `media/images` were made for this module by our team; no external images are used. First drafts of the lesson texts and diagrams were produced with the help of Claude (Anthropic). Every section was then checked by its author and by a reviewer who is not the author. All significant AI use is recorded with prompts, outputs and our checks in the project log and personal logs (not stored in this public repository).
 
-## Current Progress (November 5, 2026)
+## Final version
 
-**Done (Markdown Content V2.0):** all 21 sections written with explanations, worked examples, diagrams, activities and checked answers, and reviewed by a teammate; lessons 1.1 and 1.2 revised after Stage 1 feedback; glossary and study route added.
+**Version 3.0 (final), 28 November 2026.** All 21 sections are complete and checked. Changes since Stage 2:
 
-**In progress (Stage 2, due November 7):** study guide and test bank, PPT slides, video tutorials.
+- corrections from the Stage 2 content review applied to ten sections (1.4, 1.5, 2.2 to 2.6, 3.4 to 3.6, 4.1);
+- 13 new diagrams added for the worked examples, following the teacher's feedback to use more images (35 diagrams in total);
+- placeholder files removed; README, module outline and task list updated.
 
-**Next (Stage 3, due November 28):** revisions based on teacher and audience feedback.
+**Known limitations:** the content is written for complete beginners, so some topics are simplified (for example, the TCP/IP model is shown with four layers and IPv6 is only mentioned). The online Little Man Computer activity in 1.4 is optional and depends on an external website.
