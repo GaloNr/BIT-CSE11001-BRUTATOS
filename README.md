@@ -29,11 +29,18 @@ The full list of learning goals, the order of topics, authors, reviewers and the
 
 ## Start here
 
-1. Read [MODULEOUTLINE.md](MODULEOUTLINE.md) for the learning goals and the list of sections.
-2. Follow the study route in [media/studyplan.md](media/studyplan.md): sections 1.1 to 1.7, then 2.1 to 2.7, then 3.1 to 3.6, and finish with 4.1.
-3. Keep [GLOSSARY.md](GLOSSARY.md) open: every key term has one definition used in all our materials.
+All final learning materials (Study Guide, Test Bank, slides and the four videos) are in the release **[Final materials](https://github.com/GaloNr/BIT-CSE11001-BRUTATOS/releases/tag/final-materials)**: on this page, click **Releases** on the right, then **Final materials**, and download the files under **Assets**.
 
-Each section follows the same template: After this section you can, Start with an example, Words you need, Explanation, Worked example, Try it yourself, Answers, Common mistakes, Sources.
+Recommended route for one topic: slides for the overview, then the video, then the Study Guide mission, then the Test Bank questions for that mission.
+
+1. Watch `BRUTATOS_FinalVideo01_Hardware.mp4` (6 min).
+2. Open the Study Guide at Mission 1.1 and work through the missions in order: 1.1 to 1.7, 2.1 to 2.7, 3.1 to 3.6, then 4.1.
+3. After each part, answer the Test Bank questions for it; every answer in the Answer Key is explained.
+4. Keep [GLOSSARY.md](GLOSSARY.md) open: every key term has one definition used in all our materials.
+
+No programming and no installation are needed. Mission 1.4 has an optional activity with a free web simulator (Little Man Computer); the paper trace in the same mission works without it.
+
+The same lessons are also here as Markdown, one file per mission (see Where To Find). Each follows the same template: After this section you can, Start with an example, Words you need, Explanation, Worked example, Try it yourself, Answers, Common mistakes, Sources.
 
 ## Where To Find
 
@@ -49,14 +56,15 @@ Each section follows the same template: After this section you can, Start with a
 
 ## Learning resources built from this content
 
-The Study Guide and Test Bank, the PPT slides and the four video tutorials are too large for this repository. They are submitted as separate assignments on Lexue:
+The final files are too large for the repository, so they are attached to the release [Final materials](https://github.com/GaloNr/BIT-CSE11001-BRUTATOS/releases/tag/final-materials):
 
 | Resource | Files |
 | --- | --- |
-| Study Guide and Test Bank | `BRUTATOS_Stage2_StudyGuide_TestBank_V1.zip` and its final version |
-| PPT slides | `BRUTATOS_Stage2_PPT_V1.pptx` and its final version |
-| Video tutorials (watch in this order) | `BRUTATOS_Video01_Hardware.mp4`, `BRUTATOS_Video02_Networks.mp4`, `BRUTATOS_Video03_BehavioristAI.mp4`, `BRUTATOS_Video04_FinalMission.mp4` |
-| Mini lecture (BH7) | `BRUTATOS_MiniLecture_BH7.pptx` |
+| Study Guide | `BRUTATOS_Stage3_Final_StudyGuide.pdf` |
+| Test Bank (49 questions with explained answers) | `BRUTATOS_Stage3_Final_TestBank.pdf` |
+| PPT slides (46 slides with notes) | `BRUTATOS_Stage3_FinalPPT.pptx` |
+| Video tutorials (watch in this order) | `BRUTATOS_FinalVideo01_Hardware.mp4`, `BRUTATOS_FinalVideo02_Networks.mp4`, `BRUTATOS_FinalVideo03_BehavioristAI.mp4`, `BRUTATOS_FinalVideo04_FinalMission.mp4` |
+| Video guide and supporting files | `BRUTATOS_Stage3_FinalVideoGuide.pdf`, `Video01_FDE_program_LMC.txt`, `Activity_1-4b_LMC_program.txt` |
 
 ## How to open the materials
 
